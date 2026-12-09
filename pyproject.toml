@@ -1,0 +1,23 @@
+[project]
+name = "xls2xlsx"
+version = "0.1.0"
+description = "Convert legacy Excel .xls workbooks to .xlsx, keeping values and formatting"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "xlrd>=2.0.2",
+]
+
+[project.scripts]
+xls2xlsx = "xls2xlsx.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "xlwt>=1.3.0",
+]
